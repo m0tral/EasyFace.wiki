@@ -4,14 +4,16 @@ Here is you can find manuals how to add
 some new functionality into new format of watchfaces.  
 
 ## English version
-1. [Actions (Tap zones)](Actions)
-2. Circular Gauges
+1. Images format control
+2. [Actions (Tap zones)](Actions)
+3. Circular Gauges
 
 ## Русская версия
 
 Здесь вы можете найти информацию как добавить тот или иной элемент  
 в новые циферблаты через редактор EasyFace  
 
-1. [Действия (Тап зоны)](ActionsRU)
-2. Круговые шкалы
+1. Управление форматом картинок
+2. [Действия (Тап зоны)](ActionsRU)
+3. Круговые шкалы
 

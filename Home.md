@@ -22,13 +22,12 @@ some new functionality into new format of watchfaces.
 4. Круговые шкалы
 5. Линейные шкалы
 
-## Chinese section
+## 中文版本
 
-Here is you can find manuals how to add  
-some new functionality into new format of watchfaces.  
+在这里你可以了解支持最新格式的EasyFace使用扩展教程 
 
-1. [Images format control](ImageFormatCN)
-2. [Actions (Tap zones)](ActionsCN)
+1. [图片格式转换](ImageFormatCN)
+2. [点击跳转应用组件](ActionsCN)
 3. Configurable widgets
 4. Circular Gauges
 5. Progressbar Gauges

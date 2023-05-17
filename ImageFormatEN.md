@@ -12,9 +12,9 @@ Name of such elements can contain `_RGB` or `_RGBA` ending.
 `_RGBA` => 32bit RGB with alpha channel, i.e. transparency (4 bytes per pixel)  
 
 ## Tips to use
-watch gen2 has no compression, so its better to use everywhere where possible RGB
+watch gen2 has no compression, so its better to use everywhere where possible RGB  
 RW2, MB8 watch sometimes better to use RGBA, where transparency required,  
-these watches has compression, so its not so important for size,
+these watches has compression, so its not so important for size,  
 for example, a fully transparent RGBA image may use as [Tap zone](Actions)
 
 [Back to main](Home)

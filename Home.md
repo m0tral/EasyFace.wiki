@@ -22,6 +22,7 @@ some new functionality into new format of watchfaces.
 4. Круговые шкалы
 5. [Линейные шкалы](ProgressbarRU)
 6. Погода
+7. ID's источников данных
 
 ## 简体中文版
 

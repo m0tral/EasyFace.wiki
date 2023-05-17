@@ -14,9 +14,9 @@ where {1} is prefix `btn_` - required
 where {2} is postfix `_RGB` or `_RGBA` -> RGB => rgb565, RGBA => 32bit RGB with alpha channel (transparent)  
 example as on picture: `btn_[weather]_RGBA`
 
-3. actionId can be 2 types:
-3.1 JerryScript app name (runs the app)
-3.2 goto page action, can be set from the following list:
+3. actionId can be 2 types:  
+3.1 JerryScript app name (runs the app)  
+3.2 goto page action, can be set from the following list:  
 
 `steps`
 `calories`

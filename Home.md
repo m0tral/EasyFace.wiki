@@ -16,4 +16,5 @@ some new functionality into new format of watchfaces.
 1. Управление форматом картинок
 2. [Действия (Тап зоны)](ActionsRU)
 3. Круговые шкалы
+4. Линейные шкалы
 

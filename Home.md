@@ -1,9 +1,10 @@
 # EasyFace wiki
 
+## English version
+
 Here is you can find manuals how to add  
 some new functionality into new format of watchfaces.  
 
-## English version
 1. Images format control
 2. [Actions (Tap zones)](Actions)
 3. Configurable widgets
@@ -21,3 +22,13 @@ some new functionality into new format of watchfaces.
 4. Круговые шкалы
 5. Линейные шкалы
 
+## Chinese section
+
+Here is you can find manuals how to add  
+some new functionality into new format of watchfaces.  
+
+1. Images format control
+2. [Actions (Tap zones)](Actions)
+3. Configurable widgets
+4. Circular Gauges
+5. Progressbar Gauges

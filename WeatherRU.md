@@ -7,4 +7,6 @@ _Redmi Wacth 2/3, Mi band 7 pro/8_
 [WheaterList.zip](https://github.com/m0tral/EasyFace/files/11500547/WheaterList.zip)
 
 _Gen2_  
+![image](https://github.com/m0tral/EasyFace/assets/57414291/6078e367-881a-43d1-8d3b-18050f5a1eda)
+  
 [Вернуться к содержанию](Home)

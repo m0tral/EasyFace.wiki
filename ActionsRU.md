@@ -25,8 +25,8 @@
 
 `steps` - Шаги  
 `calories` - Калории  
-`standing` -   
-`moving` -   
+`standing` - Разминка   
+`moving` - Легкая активность   
 `hrm` - Пульс  
 `spo2` - SpO2  
 `stress` - Стресс  

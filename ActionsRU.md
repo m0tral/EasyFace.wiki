@@ -14,7 +14,7 @@
 2. Измените имя на такое `{0}[actionId]{1}`,  
 где {1} это префикс, требуется: `btn_`  
 где {2} это постфикс, опционально: `_RGB` или `_RGBA`  
-RGB => rgb565, RGBA => 32bit RGB with alpha channel (transparent)  
+`RGB` => rgb565, `RGBA` => 32bit RGB with alpha channel (transparent)  
   
 пример использования, как на картинке: `btn_[weather]_RGBA`
 

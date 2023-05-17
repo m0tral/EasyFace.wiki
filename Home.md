@@ -6,7 +6,9 @@ some new functionality into new format of watchfaces.
 ## English version
 1. Images format control
 2. [Actions (Tap zones)](Actions)
-3. Circular Gauges
+3. Configurable widgets
+4. Circular Gauges
+5. Progressbar Gauges
 
 ## Русская версия
 
@@ -15,7 +17,7 @@ some new functionality into new format of watchfaces.
 
 1. [Управление форматом картинок](ImageFormatRU)
 2. [Действия (Тап зоны)](ActionsRU)
-3. Конфигурируемые элементы
+3. Конфигурируемые виджеты
 4. Круговые шкалы
 5. Линейные шкалы
 

@@ -23,16 +23,16 @@
 3.2 название действия, которое запускается по нажатию, идет переход на страницу интерфейса часов,  
 нужно выбрать из списка:  
 
-`steps`
-`calories`
-`standing`
-`moving`
-`hrm`
-`spo2`
-`stress`
-`weather`
-`alarm`
-`music`
+`steps` - Шаги  
+`calories` - Калории  
+`standing` -   
+`moving` -   
+`hrm` - Пульс  
+`spo2` - SpO2  
+`stress` - Стресс  
+`weather` - Погода  
+`alarm` - Будильники  
+`music` - Музыка  
 
 [Вернуться к содержанию](Home)
 

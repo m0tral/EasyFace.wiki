@@ -21,7 +21,7 @@ some new functionality into new format of watchfaces.
 3. Конфигурируемые виджеты
 4. Круговые шкалы
 5. [Линейные шкалы](ProgressbarRU)
-6. Погода
+6. [Погода](WeatherRU)
 7. ID's источников данных
 
 ## 简体中文版

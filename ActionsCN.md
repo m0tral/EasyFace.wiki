@@ -21,15 +21,25 @@
 3.2 跳转至应用页面, 可以选择如下列表中的ID跳转插入:  
 
 步数：`steps`
+
 卡路里：`calories`
+
 站立：`standing`
+
 活动：`moving`
+
 心率：`hrm`
+
 血氧：`spo2`
+
 压力：`stress`
+
 天气：`weather`
+
 闹钟：`alarm`
+
 音乐：`music`
+
 
 [返回首页](Home)
 

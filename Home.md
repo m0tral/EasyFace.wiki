@@ -20,7 +20,7 @@ some new functionality into new format of watchfaces.
 2. [Действия (Тап зоны)](ActionsRU)
 3. Конфигурируемые виджеты
 4. Круговые шкалы
-5. Линейные шкалы
+5. [Линейные шкалы](ProgressbarRU)
 
 ## 简体中文版
 

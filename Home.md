@@ -1,4 +1,4 @@
-EasyFace wiki
+# EasyFace wiki
 
 ## English version
 1. [Actions (Tap zones)](Actions)

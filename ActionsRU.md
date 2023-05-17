@@ -34,5 +34,5 @@ RGB => rgb565, RGBA => 32bit RGB with alpha channel (transparent)
 `alarm`
 `music`
 
-[Вернуться к содержанию](/)
+[Вернуться к содержанию](Home)
 

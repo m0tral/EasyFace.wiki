@@ -1,20 +1,21 @@
-# Images format control
+# 切换图片格式
 
-Watchfaces images can have different types,  
-in binary watchface file, but not EasyFace editor.  
+图片格式位于现成的二进制文件中，EasyFace编译器打包了这些二进制文件
 
-To control it EasyFace compiler use specific postfix in widgets `Name`.  
-It works for widgets of type `Image`, and title of filename of `preview`  
+在控件的`名称`中加入相应后缀，可控制图片打包的格式。
 
-Name of such elements can contain `_RGB` or `_RGBA` ending.
+图片格式适用于`图片`控件, 和 表盘属性`缩略图`  
+注意：`缩略图`需要`图片文件名称`后加后缀
 
-`_RGB` => rgb565 (2 bytes per pixel, it takes lower space, but has no alpha channel)  
-`_RGBA` => 32bit RGB with alpha channel, i.e. transparency (4 bytes per pixel)  
+图片格式的名称必须以 `_RGB` 或者 `_RGBA` 结尾
 
-## Tips to use
-watch gen2 has no compression, so its better to use everywhere where possible RGB  
-RW2, MB8 watch sometimes better to use RGBA, where transparency required,  
-these watches has compression, so its not so important for size,  
-for example, a fully transparent RGBA image may use as [Tap zone](ActionsCN)
+`_RGB` => rgb565 (每像素 2 个字节，生成的图片文件较小，但是没有透明图片Alpha通道)  
+`_RGBA` => 32bit RGB （每像素 4 个字节，带透明图片 Alpha 通道及可以使用透明度）  
 
-[Back to main](Home)
+## 小贴士
+第二代手表（详见BandBBS）没有压缩图片
+如果可能的话，最好在`小米手环8` 、`红米手表2`等设备使用`_RGB`
+在使用透明图片的地方上，可以使用`_RGBA`，有压缩但是不会占用太大空间
+例如：你可以在[点击跳转应用组件](ActionsCN)使用`_RGBA`格式图片
+
+[返回首页](Home)

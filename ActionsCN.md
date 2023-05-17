@@ -14,6 +14,7 @@
 2. 将控件名称设定成： `{0}[actionId]{1}`,  
 其中 {1} 是前缀 `btn_` 此前缀必不可少
  {2} 是后缀 `_RGB` 或 `_RGBA` -> RGB => rgb565, RGBA => 带有alpha通道的32 bit RGB（可使用透明图片） 
+
 例如上图所示: `btn_[weather]_RGBA`
 
 3. 按钮控件ID可以为两种类型:  

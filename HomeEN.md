@@ -1,5 +1,5 @@
 ## English version
-### Russian, Chinese
+### [Russian](Home) | [Chinese](HomeCN)
 
 Here is you can find manuals how to add  
 some new functionality into new format of watchfaces.  

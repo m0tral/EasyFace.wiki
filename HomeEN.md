@@ -1,1 +1,11 @@
-Home EN
+## English version
+### Russian, Chinese
+
+Here is you can find manuals how to add  
+some new functionality into new format of watchfaces.  
+
+1. [Images format control](ImageFormatEN)
+2. [Actions (Tap zones)](Actions)
+3. Configurable widgets
+4. Circular Gauges
+5. Progressbar Gauges

@@ -25,7 +25,7 @@ some new functionality into new format of watchfaces.
 4. Круговые шкалы
 5. [Линейные шкалы](ProgressbarRU)
 6. [Погода](WeatherRU)
-
+7. Анимации
 
 ## 简体中文版
 

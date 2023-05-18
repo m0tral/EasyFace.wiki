@@ -36,4 +36,4 @@ some new functionality into new format of watchfaces.
 3. Configurable widgets
 4. Circular Gauges
 5. Progressbar Gauges
-6.[天气](WeatherCN)
+6. [天气](WeatherCN)

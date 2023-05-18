@@ -1,4 +1,5 @@
 ## 简体中文版
+### [Russian](Home) | [English](HomeEN)
 
 在这里你可以了解支持最新格式的EasyFace使用扩展教程 
 

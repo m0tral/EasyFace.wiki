@@ -1,3 +1,5 @@
+# EasyFace wiki
+
 ## 简体中文版
 ### [Russian](Home) | [English](HomeEN)
 

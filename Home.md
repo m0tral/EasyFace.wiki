@@ -16,6 +16,8 @@ some new functionality into new format of watchfaces.
 Здесь вы можете найти информацию как добавить тот или иной элемент  
 в новые циферблаты через редактор EasyFace  
 
+   [Общий FAQ по циферблатам](FastFAQRU)
+
 0. [Работающие блоки-функций в EasyFace](EasyfacefuncRU)
 1. [Управление форматом картинок](ImageFormatRU)
 2. [Действия (Тап зоны)](ActionsRU)
@@ -23,7 +25,7 @@ some new functionality into new format of watchfaces.
 4. Круговые шкалы
 5. [Линейные шкалы](ProgressbarRU)
 6. [Погода](WeatherRU)
-7. ID's источников данных
+
 
 ## 简体中文版
 

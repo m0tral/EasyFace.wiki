@@ -6,6 +6,7 @@
 手表/环不支持在表盘上以公里为单位显示距离，因此我们使用以下解决方法：: 
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/306e2afd-5db3-48bb-a62f-780f508f8895)  
 使用这些图片制作一个带有数据源的图像列表 - 数据源：步数-数值 （显示每 500 步的距离，有一些错误）
+
 示例代码: [distance_km.txt](https://github.com/m0tral/EasyFace/files/11506552/distance_km.txt)
 
 

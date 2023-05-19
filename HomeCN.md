@@ -9,7 +9,9 @@
 
 1. [图片格式转换](ImageFormatCN)
 2. [点击跳转应用组件](ActionsCN)
-3. Configurable widgets
-4. Circular Gauges
-5. Progressbar Gauges
+3. 可编辑组件
+4. 圆形仪表
+5. 进度条控件
 6. [天气](WeatherCN)
+7.动画
+8.图片列表

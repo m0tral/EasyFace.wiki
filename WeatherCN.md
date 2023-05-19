@@ -10,8 +10,9 @@ _Gen2_
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/6078e367-881a-43d1-8d3b-18050f5a1eda)  
 ![image](https://i.postimg.cc/y8bd7Dng/2023-05-19-152029.png) 
 ![image](https://i.postimg.cc/TYPfhRKr/2023-05-19-152045.png)
+
 具有这些图标的项目示例：
-[700001815_JinseRU.zip](https://github.com/m0tral/EasyFace/files/11504069/700001815_JinseRU.zip)
+[点击此处下载文件示例](https://github.com/m0tral/EasyFace/files/11504069/700001815_JinseRU.zip)
 
 
   

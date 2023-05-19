@@ -9,5 +9,6 @@ Default index value: **0**
 Data source: **Month**  
 **Index1**- Январь, далее по порядку до 12го месяца  
 Default index value: **1**  
-![image](https://github.com/m0tral/EasyFace/assets/57414291/2597223d-613e-45fe-b3d4-14c6308de462)
+![image](https://github.com/m0tral/EasyFace/assets/57414291/2597223d-613e-45fe-b3d4-14c6308de462)  
+### [Погода](WeatherRU)
 

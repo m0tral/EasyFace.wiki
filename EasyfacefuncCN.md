@@ -1,0 +1,11 @@
+**使用于第二代及更高版本的EasyFace可用功能**  
+![worked](https://i.postimg.cc/qvWJ1mHv/2023-05-19-180148.png)  
+不支持高级控件（常用数据显示控件未尝试）  
+天气图标使用图片列表 数据源 - 天气-类型 
+日期使用图片列表 数据源 - 星期 
+手表/环不支持在表盘上以公里为单位显示距离，因此我们使用以下解决方法：: 
+![image](https://github.com/m0tral/EasyFace/assets/57414291/306e2afd-5db3-48bb-a62f-780f508f8895)  
+使用这些图片制作一个带有数据源的图像列表 - 数据源：步数-数值 （显示每 500 步的距离，有一些错误）
+示例代码: [distance_km.txt](https://github.com/m0tral/EasyFace/files/11506552/distance_km.txt)
+
+

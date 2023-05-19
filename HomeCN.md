@@ -7,7 +7,7 @@
 
 [表盘工具常见问题FAQ](FastFAQCN)
 
-0. EasyFace可用功能介绍
+0. [EasyFace可用功能介绍](EasyfacefucCN)
 1. [图片格式转换](ImageFormatCN)
 2. [点击跳转应用组件](ActionsCN)
 3. 可编辑组件

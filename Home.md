@@ -16,4 +16,5 @@
 5. [Линейные шкалы](ProgressbarRU)
 6. [Погода](WeatherRU)
 7. Анимации
+8. [ImageList](ImageListRU)
 

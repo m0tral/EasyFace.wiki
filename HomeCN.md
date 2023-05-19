@@ -5,7 +5,7 @@
 
 在这里你可以了解支持最新格式的EasyFace使用扩展教程 
 
-表盘工具常见问题FAQ
+[表盘工具常见问题FAQ](FastFAQCN)
 
 1. [图片格式转换](ImageFormatCN)
 2. [点击跳转应用组件](ActionsCN)

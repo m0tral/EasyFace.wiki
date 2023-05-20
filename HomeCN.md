@@ -7,8 +7,7 @@
 
 [表盘工具常见问题FAQ](FastFAQCN)
 
--1. [EasyFace表盘推送方法](PushWFCN)
-
+0. [EasyFace表盘推送方法](PushWFCN)
 0. [EasyFace可用功能介绍](EasyfacefuncCN)
 1. [图片格式转换](ImageFormatCN)
 2. [点击跳转应用组件](ActionsCN)

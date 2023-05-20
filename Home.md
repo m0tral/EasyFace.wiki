@@ -15,7 +15,7 @@
 4. Круговые шкалы
 5. [Линейные шкалы](ProgressbarRU)
 6. [Погода](WeatherRU)
-7. Анимации
+7. [Анимации](AnimationRU)
 8. [ImageList](ImageListRU)
 9. [DigitalNumbers](DigitalNumbersRU)
 

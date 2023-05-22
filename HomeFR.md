@@ -1,6 +1,6 @@
 # EasyFace wiki
 
-## Francias version
+## Français version
 ### [Russian](Home) | [English](HomeEN) | [Italian](HomeIT) | [Español](HomeES) | [简体中文](HomeCN)
 
 Here is you can find manuals how to add  

@@ -1,7 +1,7 @@
 # EasyFace wiki
 
 ## Italian version
-### [Russian](Home) | [English](HomeEN) | [Francias](HomeFR) | [Espana](HomeES) | [简体中文](HomeCN)
+### [Russian](Home) | [English](HomeEN) | [Francias](HomeFR) | [Español](HomeES) | [简体中文](HomeCN)
 
 Here is you can find manuals how to add  
 some new functionality into new format of watchfaces.  

@@ -8,3 +8,5 @@ For animations you should use **ImageList** component
 If you use images with transparent backgroud use postfix `_RGBA` in name
 
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/41443e2b-771d-4fc8-b9d2-6c912f45e3f8)
+
+[Back to Home](HomeEN)

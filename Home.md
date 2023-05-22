@@ -1,7 +1,7 @@
 # EasyFace wiki
 
 ## Русская версия
-### [English](HomeEN) | [Italian](HomeIT) | [Francias](HomeFR) | [Español](HomeES) | [简体中文](HomeCN)
+### [English](HomeEN) | [Italian](HomeIT) | [Français](HomeFR) | [Español](HomeES) | [简体中文](HomeCN)
 
 Здесь вы можете найти информацию как добавить тот или иной элемент  
 в новые циферблаты через редактор EasyFace  

@@ -1,7 +1,7 @@
 # EasyFace wiki
 
 ## Español version
-### [Russian](Home) | [English](HomeEN) | [Italian](HomeIT) | [Español](HomeES) | [简体中文](HomeCN)
+### [Russian](Home) | [English](HomeEN) | [Italian](HomeIT) | [Français](HomeFR) | [简体中文](HomeCN)
 
 Aquí puede encontrar manuales sobre cómo agregar  
 alguna nueva funcionalidad en un nuevo formato de esferas de reloj.

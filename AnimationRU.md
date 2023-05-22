@@ -6,3 +6,5 @@ yy - пауза на фрейм, мсек (чем меньше число - те
 Если картинки с прозрачным фоном дописываем к имени виджета **_RGBA**, так же есть ключ **_nocompression**  
 
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/41443e2b-771d-4fc8-b9d2-6c912f45e3f8)
+
+[Back to main](HomeEN)

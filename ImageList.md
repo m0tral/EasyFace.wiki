@@ -13,3 +13,4 @@ Data source: **Month**
 Default index value: **1**  
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/2597223d-613e-45fe-b3d4-14c6308de462)  
 
+[Back to main](HomeEN)

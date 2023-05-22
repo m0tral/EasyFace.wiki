@@ -17,4 +17,4 @@ RW2, MB8 watch sometimes better to use RGBA, where transparency required,
 these watches has compression, so its not so important for size,  
 for example, a fully transparent RGBA image may use as [Tap zone](Actions)
 
-[Back to main](Home)
+[Back to main](HomeEN)

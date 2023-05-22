@@ -1,5 +1,3 @@
-## Animations
-
 For animations you should use **ImageList** component
 
 1. insert imageList  

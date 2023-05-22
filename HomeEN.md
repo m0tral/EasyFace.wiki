@@ -11,3 +11,4 @@ some new functionality into new format of watchfaces.
 3. Configurable widgets
 4. Circular Gauges
 5. Progressbar Gauges
+7. [Animations](Animations)

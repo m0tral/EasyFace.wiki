@@ -11,4 +11,7 @@ some new functionality into new format of watchfaces.
 3. Configurable widgets
 4. Circular Gauges
 5. Progressbar Gauges
+6. [Weather](Weather)
 7. [Animations](Animations)
+8. [ImageList](ImageList)
+9. [DigitalNumber](DigitalNumber)

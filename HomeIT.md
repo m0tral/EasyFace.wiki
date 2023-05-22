@@ -3,8 +3,8 @@
 ## Italian version
 ### [Russian](Home) | [English](HomeEN) | [Français](HomeFR) | [Español](HomeES) | [简体中文](HomeCN)
 
-Here is you can find manuals how to add  
-some new functionality into new format of watchfaces.  
+Qui puoi trovare i manuali su come aggiungere  
+alcune nuove funzionalità in un nuovo formato di quadranti. 
 
 1. [Images format control](ImageFormatIT)
 2. [Actions (Tap zones)](ActionsIT)

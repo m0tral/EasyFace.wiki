@@ -3,8 +3,8 @@
 ## Español version
 ### [Russian](Home) | [English](HomeEN) | [Italian](HomeIT) | [Español](HomeES) | [简体中文](HomeCN)
 
-Here is you can find manuals how to add  
-some new functionality into new format of watchfaces.  
+Aquí puede encontrar manuales sobre cómo agregar  
+alguna nueva funcionalidad en un nuevo formato de esferas de reloj.
 
 1. [Images format control](ImageFormatFR)
 2. [Actions (Tap zones)](ActionsFR)

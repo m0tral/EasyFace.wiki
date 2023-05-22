@@ -1,7 +1,7 @@
 # EasyFace wiki
 
 ## 简体中文版
-### [Russian](Home) | [English](HomeEN)
+### [Russian](Home) | [English](HomeEN) | [Italian](HomeIT) | [Français](HomeFR) | [Español](HomeES)  
 
 在这里你可以了解支持最新格式的EasyFace使用扩展教程 
 

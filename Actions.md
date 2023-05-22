@@ -31,5 +31,5 @@ example as on picture: `btn_[weather]_RGBA`
 `alarm`
 `music`
 
-[Back to main](Home)
+[Back to main](HomeEN)
 

@@ -14,5 +14,5 @@
 4. 圆形仪表
 5. 进度条控件
 6. [天气](WeatherCN)
-7. 动画
+7. [动画](animationCN)
 8. [图片列表](ImageListCN)

@@ -10,7 +10,7 @@
 0. [EasyFace可用功能介绍](EasyfacefuncCN)
 1. [图片格式转换](ImageFormatCN)
 2. [点击跳转应用组件](ActionsCN)
-3. 可编辑组件
+3. 可编辑组件(尚不支持）
 4. 圆形仪表
 5. 进度条控件
 6. [天气](WeatherCN)

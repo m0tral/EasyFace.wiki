@@ -11,7 +11,7 @@ for Redmi Watch 3, Mi Band 8
 1. Insert an image as tap zone area.  
 It can be a transparent image.  
 
-2. Set name as following `{0}[actionId]{1}`,  
+2. Set name as following `{1}[actionId]{2}`,  
 where {1} is prefix `btn_` - required  
 where {2} is postfix `_RGB` or `_RGBA` -> RGB => rgb565, RGBA => 32bit RGB with alpha channel (transparent)  
 example as on picture: `btn_[weather]_RGBA`

@@ -3,8 +3,11 @@
 ## Italian version
 ### [Russian](Home) | [English](HomeEN) | [Français](HomeFR) | [Español](HomeES) | [简体中文](HomeCN)
 
-Qui puoi trovare i manuali su come aggiungere  
-alcune nuove funzionalità in un nuovo formato di quadranti. 
+Qui puoi trovare i manuali su come usare e aggiungere
+alcune nuove funzionalità nella progettazione di nuovi quadranti
+in un nuovo formato con l'editor EasyFace.
+
+[FAQ (Domande Frequenti)](FastFAQIT)
 
 1. [Images format control](ImageFormatIT)
 2. [Actions (Tap zones)](ActionsIT)

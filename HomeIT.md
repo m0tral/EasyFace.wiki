@@ -9,6 +9,7 @@ in un nuovo formato con l'editor EasyFace.
 
 [FAQ (Domande Frequenti)](FastFAQIT)
 
+0. [Blocco Funzioni da utilizzare in EasyFace](EasyfacefuncIT)
 1. [Images format control](ImageFormatIT)
 2. [Actions (Tap zones)](ActionsIT)
 3. Configurable widgets

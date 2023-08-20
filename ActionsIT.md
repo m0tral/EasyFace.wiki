@@ -20,15 +20,24 @@ esempio come raffigurato sopra: `btn_[weather]_RGBA`
 3.1 Nome dell'app JerryScript (esegue l'app)  
 3.2 azione vai alla pagina, può essere selezionato e impostato dal seguente elenco:  
 
-`steps`
-`calories`
-`standing`
-`moving`
-`hrm`
-`spo2`
-`stress`
-`weather`
-`alarm`
-`music`
+`steps` (visualizza passi)
+
+`calories`(visualizza calorie)
+
+`standing`(in piedi)
+ 
+`moving`(attività)
+
+`hrm`(batito cardiaco)
+
+`spo2`(ossigeno nel sangue9
+
+`stress`(visualizza lo stress)
+
+`weather`(visualizza il meteo)
+
+`alarm`(visualizza la sveglia)
+
+`music`(controllo remoto riproduttore musicale)
 
 [Torna alla main](HomeIT)

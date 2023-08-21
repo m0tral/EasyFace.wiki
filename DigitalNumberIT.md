@@ -2,7 +2,7 @@ Con questa Funzione si possono creare componenti a base numerica che servono per
 
 Note per `MB7Pro` e `MB8` :
 
-È necessario utilizzare come fonte dati solo Ora alta/bassa, Minuto alta/bassa, Secondi alti/bassi per la corretta visualizzazione delle letture sul quadrante. Dunque sono necessari 4 set completi di immagini che rappresentano i numeri da 0 a 9 + il segno negativo. Come segno negativo generalmente si usa un altro numero 0 o in caso della temperatura per il meteo come fonte dati si usa il "-". **Non si può utilizzare la stessa immagine per due fonti dati diverse. La denominazione delle immagini deve essere univoca.** 
+È necessario utilizzare come fonte dati solo Ora alta/bassa, Minuto alta/bassa, Secondi alti/bassi per la corretta visualizzazione delle letture sul quadrante. Dunque sono necessari 4 set completi di immagini che rappresentano i numeri da 0 a 9 + il segno negativo. Come segno negativo generalmente si usa un altro numero 0 o in caso della temperatura per il meteo come fonte dati si usa il "-". **Non si può utilizzare la stessa immagine per due fonti dati diverse. La denominazione delle immagini deve essere univoca e le dimensioni devono essere uguali per ogni singolo set.** 
 
 Esempio di quadrante per `MB7PRO` (vale anche per MB8):  
 

@@ -11,11 +11,11 @@ in un nuovo formato con l'editor EasyFace.
 
 0. [Blocco Funzioni da utilizzare in EasyFace](EasyfacefuncIT)
 1. [Images format control](ImageFormatIT)
-2. [Actions (Tap zones)](ActionsIT)
+2. [Azioni (Zone di Tocco)](ActionsIT)
 3. Configurable widgets
 4. Circular Gauges
 5. Progressbar Gauges
-6. [Weather](WeatherIT)
-7. [Animations](AnimationsIT)
+6. [Tempo(Meteo)](WeatherIT)
+7. [Animazioni](AnimationsIT)
 8. [ImageList](ImageListIT)
 9. [DigitalNumber](DigitalNumberIT)

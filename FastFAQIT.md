@@ -15,9 +15,9 @@
 </details>
 
 <details>
-    <summary>D: Qual è la risoluzione dello sfondo e del anteprima (preview) per il Redmi Watch 3?*</summary>
+    <summary>D: Qual è la risoluzione dello sfondo e del anteprima (preview) per il Redmi Watch 3 ?</summary>
 
-- **R:** La risoluzione massima supportata varia per ongni modello. Vedi [Lista](ResolutionListIT).
+- **R:** La risoluzione massima supportata varia per ogni modello. Vedi [Lista](ResolutionListIT).
 ***
 </details>
 

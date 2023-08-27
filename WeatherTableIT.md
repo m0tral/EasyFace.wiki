@@ -15,3 +15,8 @@
 | 13 | Forte temporale | 28 | Nevicata moderata/intensa |  |  |
 | 14 | Nevicata | 29 | Nevicata intensa/bufera |  |  |
 | 15 | Nevicata leggera | 30 | Pulviscolo |  |  |
+
+[Torna alle FAQ](FastFAQIT)
+
+[Torna alla Tempo/Meteo](WeatherIT)
+

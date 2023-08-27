@@ -39,7 +39,7 @@
 <details>
     <summary>D:Quali sono gli indici corrispondenti ad ogni singolo stato meteorrologico?</summary>
 
-- **R:** Decomprimere un quadrante dell'orologio con un widget meteo e copiare da li o consultare la tabella di [riferimento Indici/Stati](WeatheTableIT).
+- **R:** Decomprimere un quadrante dell'orologio con un widget meteo e copiare da li o consultare la tabella di [riferimento Indici/Stati](WeatherTableIT).
 ***
 </details>
 

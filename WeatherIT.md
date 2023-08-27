@@ -5,6 +5,8 @@ I nomi dei file sono indici meteorologici uguali in EasyFace
 Sample di un progetto con meteo:
 [WheaterList.zip](https://github.com/m0tral/EasyFace/files/11500547/WheaterList.zip)
 
+[Tabella di riferimento](WeatherTableIT) valori indici corrispondente ad ogni stato meteorologico.
+
 _Gen2_  
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/6078e367-881a-43d1-8d3b-18050f5a1eda)  
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/093a91ef-552c-4373-a3aa-9f951cbe1bf8)

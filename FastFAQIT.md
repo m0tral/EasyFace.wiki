@@ -100,5 +100,12 @@ e "0". Peri valori di temperatura lì impostano il segno "-"
 ***
 </details>
 
+<details>
+    <summary>D: Come faccio a conoscere le dimensioni della Preview del Redmi Watch 3 Actve ?</summary>
+
+- **R:** Consulta la [lista delle risoluzioni](ResolutionListIT) o decomprimi un quadrante e verifica.
+***
+</details>
+
 ***
 [Torna alla main](HomeIT)

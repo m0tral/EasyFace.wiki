@@ -1,20 +1,20 @@
 | Indice | Descrizione | Indice | Descrizione | Induce | Descrizione |
 | ------ | ----------- | ------ | ----------- | ------ | ----------- |
-| 1 | Sereno | 16 | Nevicata moderata | 31 | Vento |
-| 2 | Nuvoloso | 17 | Nevicata intensa | 32 | Bufera di sabbia |
-| 3 | Coperto | 18 | Bufera di neve | 33 | Nebbia |
-| 4 | Rovesci | 19 | Foschia | 34 | Nebbia fitta |
-| 5 | Temporale | 20 | Pioggia gelida | 35 | Foschia leggera |
-| 6 | Grandine | 21 | Tempesta di sabbia | 36 | Foschia moderata |
-| 7 | Nevischio | 22 | Pioggia leggera/moderata | 37 | Foschia forte |
-| 8 | Pioggia leggera | 23 | pioggia moderata/intensa | 38 | Foschia grave |
-| 9 | Pioggia moderata | 24 | Pioggia intensa/temporalesca | 39 | Nebbia |
-| 10 | Pioggia intensa | 25 | tempesta di pioggia/diluvio | 40 | Nebbia grave |
-| 11 | Pioggia temporalesca | 26 | Acquazzone/pioggia intensa | 41 | Non riportato |
-| 12 | Acquazzone | 27 | Nevicata leggera/moderata | 42 | Pioggia |
-| 13 | Forte temporale | 28 | Nevicata moderata/intensa |  |  |
-| 14 | Nevicata | 29 | Nevicata intensa/bufera |  |  |
-| 15 | Nevicata leggera | 30 | Pulviscolo |  |  |
+| 0 | Sereno | 15 | Nevicata moderata | 30 | Vento |
+| 1 | Nuvoloso | 16 | Nevicata intensa | 31 | Bufera di sabbia |
+| 2 | Coperto | 17 | Bufera di neve | 32 | Nebbia |
+| 3 | Rovesci | 18 | Foschia | 33 | Nebbia fitta |
+| 4 | Temporale | 19 | Pioggia gelida | 34 | Foschia leggera |
+| 5 | Grandine | 20 | Tempesta di sabbia | 35 | Foschia moderata |
+| 6 | Nevischio | 21 | Pioggia leggera/moderata | 36 | Foschia forte |
+| 7 | Pioggia leggera | 22 | pioggia moderata/intensa | 37 | Foschia grave |
+| 8 | Pioggia moderata | 23 | Pioggia intensa/temporalesca | 38 | Nebbia |
+| 9 | Pioggia intensa | 24 | tempesta di pioggia/diluvio | 39 | Nebbia grave |
+| 10 | Pioggia temporalesca | 25 | Acquazzone/pioggia intensa | 40 | Non riportato |
+| 11 | Acquazzone | 26 | Nevicata leggera/moderata | 41 | Pioggia |
+| 12 | Forte temporale | 27 | Nevicata moderata/intensa |  |  |
+| 143| Nevicata | 28 | Nevicata intensa/bufera |  |  |
+| 14 | Nevicata leggera | 29 | Pulviscolo |  |  |
 
 [Torna alle FAQ](FastFAQIT)
 

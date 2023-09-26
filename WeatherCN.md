@@ -1,8 +1,8 @@
 # 天气 
-适用于 `红米手表2/3`, `小米手环7Pro/8`系列 
+适用于 `红米手表2/3`, `小米手环7Pro`，`小米手环8`，`小米手环8Pro`
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/f6ddea0d-ab89-482a-bfe9-6ad07834be8e)  
 文件名与EasyFace的索引值相对应  
-**对于`小米手环7Pro` 天气索引值不超过40个(对于国际版不超过20个)**  
+**天气索引值共有二十余个！**  
 具有这些图标的项目示例:
 [WheaterList.zip](https://github.com/m0tral/EasyFace/files/11500547/WheaterList.zip)
 

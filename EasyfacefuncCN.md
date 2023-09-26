@@ -14,6 +14,8 @@
 
 示例代码: [distance_km.txt](https://github.com/m0tral/EasyFace/files/11506552/distance_km.txt)
 
+适用于`小米手环8Pro`设备的数据源: [dataSrc_list.txt](https://github.com/m0tral/EasyFace/files/12708306/dataSrc_list.txt)
+
 [返回首页](HomeCN)
 
 

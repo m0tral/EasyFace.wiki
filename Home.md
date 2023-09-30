@@ -17,5 +17,6 @@
 6. [Погода](WeatherRU)
 7. [Анимации](AnimationRU)
 8. [ImageList](ImageListRU)
-9. [DigitalNumbers](DigitalNumbersRU)  10.[Перевод](Translate)
+9. [DigitalNumbers](DigitalNumbersRU)
+10.[Перевод](Translate)
 

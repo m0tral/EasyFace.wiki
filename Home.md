@@ -8,7 +8,7 @@
 
    [Краткий FAQ по циферблатам](FastFAQRU)
 
-0. [Работающие блоки-функций в EasyFace](EasyfacefuncRU)
+0. [Working function blocks in EasyFace](EasyfacefuncEN)
 1. [Управление форматом картинок](ImageFormatRU)
 2. [Действия (Тап зоны)](ActionsRU)
 3. Конфигурируемые виджеты (пока не поддерживаются)

@@ -19,3 +19,4 @@ in un nuovo formato con l'editor EasyFace.
 7. [Animazioni](AnimationsIT)
 8. [ImageList](ImageListIT)
 9. [DigitalNumber](DigitalNumberIT)
+10. [Traduzione delle risorse](Translate)

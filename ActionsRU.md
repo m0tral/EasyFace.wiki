@@ -1,7 +1,7 @@
 # EasyFace Действия (Тап зоны)
 
 Актуально на 16.05.2023  
-для Redmi Watch 3, Mi Band 8
+для Redmi Watch 3
 
 
 ![image](https://github.com/m0tral/EasyFace/assets/46503130/4a4c3742-c80b-4479-9c96-b6b5cf62d53d)

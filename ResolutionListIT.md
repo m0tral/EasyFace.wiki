@@ -57,6 +57,14 @@
 </details>
 
 <details>
+    <summary>Redmi Watch 4</summary>
+
+- Sfondo = 390 x 450 px
+- Anteprima = 234 x 270 px
+***
+</details>
+
+<details>
     <summary>Redmi Watch 3 Active</summary>
 
 - Sfondo = 240 x 280 px

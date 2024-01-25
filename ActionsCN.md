@@ -22,25 +22,7 @@
 3.1 JS小程序名称 (跳转到小程序)  
 3.2 跳转至应用页面, 可以选择如下列表中的ID跳转插入:  
 
-步数：`steps`
-
-卡路里：`calories`
-
-站立：`standing`
-
-活动：`moving`
-
-心率：`hrm`
-
-血氧：`spo2`
-
-压力：`stress`
-
-天气：`weather`
-
-闹钟：`alarm`
-
-音乐：`music`
+![image](https://github.com/m0tral/EasyFace/assets/114865514/92ae04ca-fb1b-4d1b-81c8-6731197e06c2)
 
 
 [返回首页](HomeCN)

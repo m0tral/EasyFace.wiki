@@ -33,7 +33,7 @@ Mi Band 8 не поддерживается.
 `stress` - Стресс  
 `weather` - Погода  
 `alarm` - Будильники  
-`music` - Музыка
+`music` - Музыка  
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/1c8127a4-6cfa-4d3b-8f1e-c084bdf2a44b)
   
 

@@ -33,6 +33,14 @@
 </details>
 
 <details>
+    <summary>Mi Watch S3</summary>
+
+- Sfondo = 464 x 464 px
+- Anteprima = 326 x 326 px
+***
+</details>
+
+<details>
     <summary>Redmi Watch 2</summary>
 
 - Sfondo = 320 x 360 px

@@ -19,4 +19,4 @@
 8. [ImageList](ImageListRU)
 9. [DigitalNumbers](DigitalNumbersRU)
 10. [Перевод ресурсов](Translate)
-
+11. [Поворот DigitalNumber на определенный угол](DigitalNumAngleRu)

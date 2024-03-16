@@ -1,5 +1,7 @@
 Per creare una animazione si deve usare la funzione **ImageList**
 
+per MB8 e MB7Pro(Global) le animazioni non funzionano
+
 1. crea una `imageList`  
 2. rinomina in `anim_[xx@yy]`  
 `xx` - numero di ripetizioni, 0 - infinito (**Per RW3/RW2/MB7PRO** - si usa il valore massimo)  

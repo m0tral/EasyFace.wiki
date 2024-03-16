@@ -1,4 +1,5 @@
 For animations you should use **ImageList** component
+Animations do **not work** for MB8 and MB7Pro(Global)
 
 1. insert imageList  
 2. setup a name `anim_[xx@yy]`  

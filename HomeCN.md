@@ -16,5 +16,5 @@
 6. [天气](WeatherCN)
 7. [动画](animationCN)
 8. [图片列表](ImageListCN)
-9. [通用数字显示](DigitalNumberCN)
+9. [通用数字显示](DigitalNumberCN)\n
 10.[通用数字显示旋转](DigitalNumAngleCN)

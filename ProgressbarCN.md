@@ -1,4 +1,4 @@
-# 圆形进度条
+# 进度条
 ![image](https://github.com/m0tral/EasyFace/assets/57414291/1449cfb4-29ba-4f37-b0cd-41ca247e1618)  
 ![123](https://github.com/m0tral/EasyFace/assets/57414291/2c3d3f0a-3f35-4421-b638-8db2a79a7a3c)  
 使用 圆形进度条 组件并将其命名为lineProgress_<标题>

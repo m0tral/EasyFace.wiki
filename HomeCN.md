@@ -17,3 +17,4 @@
 7. [动画](animationCN)
 8. [图片列表](ImageListCN)
 9. [通用数字显示](DigitalNumberCN)
+10.[通用数字显示旋转](DigitalNumAngleCN)

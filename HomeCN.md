@@ -12,7 +12,7 @@
 2. [点击跳转应用组件](ActionsCN)
 3. 可编辑组件(尚不支持）
 4. 圆形仪表
-5. 进度条控件
+5. 进度条(ProgressbarCN)
 6. [天气](WeatherCN)
 7. [动画](animationCN)
 8. [图片列表](ImageListCN)

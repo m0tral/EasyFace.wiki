@@ -107,5 +107,12 @@ e "0". Peri valori di temperatura lì impostano il segno "-"
 ***
 </details>
 
+<details>
+    <summary>D: EasyFace è Opensource e funziona anche con Linux ?
+</summary>
+
+- **R:** No, EasyFace non è Opensource e non funziona con Linux! Per Linux si può usare [Mi-Create](https://github.com/ooflet/Mi-Create) che è più qggiornata ed anche OpenSource.(Va bene anche perr Windows)
+***
+
 ***
 [Torna alla main](HomeIT)

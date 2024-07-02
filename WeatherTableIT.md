@@ -13,7 +13,7 @@
 | 10 | Pioggia temporalesca | 25 | Acquazzone/pioggia intensa | 40 | Non riportato |
 | 11 | Acquazzone | 26 | Nevicata leggera/moderata | 41 | Pioggia |
 | 12 | Forte temporale | 27 | Nevicata moderata/intensa |  |  |
-| 143| Nevicata | 28 | Nevicata intensa/bufera |  |  |
+| 13| Nevicata | 28 | Nevicata intensa/bufera |  |  |
 | 14 | Nevicata leggera | 29 | Pulviscolo |  |  |
 
 [Torna alle FAQ](FastFAQIT)

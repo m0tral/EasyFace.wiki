@@ -20,7 +20,7 @@
     <summary>Mi Color S1 Pro</summary>
 
 - Sfondo = 480 x 480 px
-- Anteprima = 272 x 272 px
+- Anteprima = 280 x 280 px
 ***
 </details>
 
@@ -35,7 +35,7 @@
 <details>
     <summary>Mi Watch S3</summary>
 
-- Sfondo = 464 x 464 px
+- Sfondo = 466 x 466 px
 - Anteprima = 326 x 326 px
 ***
 </details>
